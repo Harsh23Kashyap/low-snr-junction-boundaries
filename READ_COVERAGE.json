@@ -1,0 +1,70 @@
+{
+ "paper": {
+  "title": "Field of Junctions: Extracting Boundary Structure at Low SNR",
+  "version": "arXiv 2011.13866v3",
+  "url": "https://arxiv.org/abs/2011.13866",
+  "pdf_sha256": "33a9984283927d41a2dd4e60509612860e48e94b9b69423ec71166cdf09b4639"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "3 Field of Junctions (3.1 Patch Likelihood, 3.2 Spatial Consistency)",
+  "4 Analysis (4.1 Initialization, start)",
+  "4.3 Optimization Details",
+  "5 Experiments",
+  "6 Limitations",
+  "Supplement: Synthetic dataset",
+  "Supplement: Runtime and effect of stride"
+ ],
+ "pages_total": 38,
+ "pages_read": 6,
+ "pages_skimmed": 32,
+ "pages_read_list": [
+  1,
+  3,
+  4,
+  5,
+  7,
+  8
+ ],
+ "figures_total": 9,
+ "figures_inspected": [
+  "Figure 7 (vertex and boundary F-score against PSNR), rendered as an image from page 7"
+ ],
+ "code": {
+  "repo": "https://github.com/dorverbin/fieldofjunctions",
+  "commit": "1b743a84ecb577117b3b672654404c04a6a1a24e",
+  "license": "none (no LICENSE file)",
+  "files_read": [
+   {
+    "path": "README.md",
+    "lines": 60
+   },
+   {
+    "path": "field_of_junctions.py",
+    "lines": 40
+   },
+   {
+    "path": "utils.py",
+    "lines": 50
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "examples/foj_demo.ipynb",
+   "reason": "demo notebook, not on the reproduced code path"
+  },
+  {
+   "path": "field_of_junctions.py lines 125-480",
+   "reason": "only signatures listed so far; full read deferred to the design stage"
+  }
+ ],
+ "open_questions": [
+  "Boundary-matching tolerance and thresholding used for the F-score are not stated in the main text; the supplement was not read for them.",
+  "Exact noise model behind each PSNR value (PSNR relative to peak 255 or 1.0) is not stated in the sections read.",
+  "Parameter values (R, lambda_B, lambda_C) used for Figure 7 are in the supplement parameters section, not read.",
+  "CPU runtime on this laptop is unmeasured."
+ ]
+}

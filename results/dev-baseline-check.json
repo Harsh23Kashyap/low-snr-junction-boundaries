@@ -1,0 +1,45 @@
+{
+ "run_dir": "results/runs/sealed-1",
+ "tolerance_px": 2,
+ "by_psnr": {
+  "0": {
+   "gradient": {
+    "n_images": 10,
+    "pooled_f": 0.7238869845308248,
+    "threshold": 0.4,
+    "precision": 0.790411540093339,
+    "recall": 0.6676911256242797
+   },
+   "foj": {
+    "n_images": 10,
+    "pooled_f": 0.784120513331088,
+    "threshold": 0.04,
+    "precision": 0.8881875563570785,
+    "recall": 0.7018824433346139
+   },
+   "foj_no_bc": {
+    "n_images": 10,
+    "pooled_f": 0.7336929194399144,
+    "threshold": 0.4,
+    "precision": 0.7340015420200463,
+    "recall": 0.733384556281214
+   }
+  },
+  "8": {
+   "gradient": {
+    "n_images": 10,
+    "pooled_f": 0.9705250387596556,
+    "threshold": 0.30000000000000004,
+    "precision": 0.9887724550898204,
+    "recall": 0.9529389166346524
+   },
+   "foj": {
+    "n_images": 10,
+    "pooled_f": 0.9812088594072703,
+    "threshold": 0.19999999999999998,
+    "precision": 0.987467747880575,
+    "recall": 0.9750288129081829
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "per_image_sd_dev_gradient_0dB": 0.084,
+ "assumed_paired_diff_sd": 0.119,
+ "half_width_95": {
+  "10": 0.074,
+  "20": 0.052,
+  "40": 0.037,
+  "60": 0.03
+ },
+ "dev_gap_reported_minus_gradient": 0.03
+}

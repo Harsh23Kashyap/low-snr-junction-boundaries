@@ -1,0 +1,51 @@
+{
+ "label": "clean rerun",
+ "scope": "partial: full gradient control (dev and eval, 0 and 8 dB, 100 of 100 image scores) and 4 of 150 field-of-junctions maps",
+ "environment": "existing locked environment/.venv (uv.lock, no rebuild), python -B, PYTHONDONTWRITEBYTECODE=1, XDG_CACHE_HOME and TORCH_HOME pointed at an empty temp dir, new run dir results/runs/rerun-1",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- bash -c \"cd . && PYTHONDONTWRITEBYTECODE=1 XDG_CACHE_HOME=/tmp/s128-nocache TORCH_HOME=/tmp/s128-nocache environment/.venv/bin/python -B scripts/rerun_clean.py results/runs/rerun-1 foj_voronoi_050_psnr0 foj_voronoi_051_psnr0 foj_no_bc_voronoi_050_psnr0 foj_voronoi_050_psnr8\""
+ ],
+ "compared": [
+  "by_psnr.0.gradient.{dev_threshold,pooled_f,precision,recall,per_image_f}",
+  "by_psnr.8.gradient.{dev_threshold,pooled_f,precision,recall,per_image_f}",
+  "per-image F and raw map for foj_voronoi_050_psnr0",
+  "per-image F and raw map for foj_voronoi_051_psnr0",
+  "per-image F and raw map for foj_no_bc_voronoi_050_psnr0",
+  "per-image F and raw map for foj_voronoi_050_psnr8"
+ ],
+ "excluded_fields": [
+  "seconds per map"
+ ],
+ "tolerances": {
+  "gradient": "exact",
+  "foj per-image F": 0.01,
+  "foj primary mean": 0.005
+ },
+ "results": {
+  "foj_voronoi_050_psnr0": {
+   "image_f": 0.5635566687539136,
+   "sealed_image_f": 0.5635566687539136,
+   "max_abs_map_diff": 0.0
+  },
+  "foj_voronoi_051_psnr0": {
+   "image_f": 0.6650774731823599,
+   "sealed_image_f": 0.6650774731823599,
+   "max_abs_map_diff": 0.0
+  },
+  "foj_no_bc_voronoi_050_psnr0": {
+   "image_f": 0.5579399141630901,
+   "sealed_image_f": 0.5579399141630901,
+   "max_abs_map_diff": 0.0
+  },
+  "foj_voronoi_050_psnr8": {
+   "image_f": 0.7291573357220551,
+   "sealed_image_f": 0.7291573357220551,
+   "max_abs_map_diff": 0.0
+  }
+ },
+ "not_rerun": "146 of 150 field-of-junctions maps (all 75 blobs maps and 71 voronoi maps), so the primary mean, mechanism check and 8 dB contrast were not recomputed from rerun maps; time box 12 minutes against about 3 CPU hours",
+ "unrun_command": "same command as above with a new run dir (results/runs/rerun-2) and all 150 map names from results/runs/sealed-1/maps",
+ "rerun_values_sha256": "98d3d0b34a501e8e4eb5cb64febf199d5884f11cf4c83d986275de0b50c11a72",
+ "matched": true,
+ "differences": []
+}

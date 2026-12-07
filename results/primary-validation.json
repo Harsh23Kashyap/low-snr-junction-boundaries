@@ -1,0 +1,305 @@
+{
+ "validator": "validate/validate_primary.py",
+ "inputs": {
+  "results/primary.json": "3ba9f322a4dbbbf3d0282d001a93d67083afa238410249b25d4218fe84b6396f",
+  "results/runs/sealed-1/maps (sha256 over sorted name+file hashes)": "2125271dcdcf8cc5512ad8eba4c2d3159bf11be71c692aeac42a1b55841191ec"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "dataset zip sha256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "150 expected maps present, no extras",
+   "ok": true,
+   "detail": "150 maps, 150 expected"
+  },
+  {
+   "name": "progress log: one success per map",
+   "ok": true,
+   "detail": "150 lines"
+  },
+  {
+   "name": "receipts match file names, seed rule, lambda_B, iterations; maps in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort membership",
+   "ok": true,
+   "detail": "{'categories': ['blobs', 'voronoi'], 'dev_indices': [0, 1, 2, 3, 4], 'eval_indices': [50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69]}"
+  },
+  {
+   "name": "dev and eval disjoint",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "settings",
+   "ok": true,
+   "detail": "{'sigma': 3.0, 'tolerance_px': 2, 'refine_iters': 100, 'stride': 3}"
+  },
+  {
+   "name": "psnr blocks and arms",
+   "ok": true,
+   "detail": "{'0': ['foj', 'foj_minus_gradient', 'foj_minus_no_bc', 'foj_no_bc', 'gradient'], '8': ['foj', 'foj_minus_gradient', 'gradient']}"
+  },
+  {
+   "name": "0 dB gradient.dev_threshold",
+   "ok": true,
+   "detail": "reported 0.4; recomputed 0.4"
+  },
+  {
+   "name": "0 dB gradient.pooled_f",
+   "ok": true,
+   "detail": "reported 0.7255503895244153; recomputed 0.7255503895244153"
+  },
+  {
+   "name": "0 dB gradient.precision",
+   "ok": true,
+   "detail": "reported 0.7781263069845253; recomputed 0.7781263069845253"
+  },
+  {
+   "name": "0 dB gradient.recall",
+   "ok": true,
+   "detail": "reported 0.6796296296296296; recomputed 0.6796296296296296"
+  },
+  {
+   "name": "0 dB gradient.per_image_f",
+   "ok": true,
+   "detail": "reported 40; recomputed 40"
+  },
+  {
+   "name": "0 dB foj.dev_threshold",
+   "ok": true,
+   "detail": "reported 0.04; recomputed 0.04"
+  },
+  {
+   "name": "0 dB foj.pooled_f",
+   "ok": true,
+   "detail": "reported 0.7765411912315976; recomputed 0.7765411912315976"
+  },
+  {
+   "name": "0 dB foj.precision",
+   "ok": true,
+   "detail": "reported 0.8934209010254638; recomputed 0.8934209010254638"
+  },
+  {
+   "name": "0 dB foj.recall",
+   "ok": true,
+   "detail": "reported 0.68670465337132; recomputed 0.68670465337132"
+  },
+  {
+   "name": "0 dB foj.per_image_f",
+   "ok": true,
+   "detail": "reported 40; recomputed 40"
+  },
+  {
+   "name": "0 dB foj_no_bc.dev_threshold",
+   "ok": true,
+   "detail": "reported 0.4; recomputed 0.4"
+  },
+  {
+   "name": "0 dB foj_no_bc.pooled_f",
+   "ok": true,
+   "detail": "reported 0.6964247515483346; recomputed 0.6964247515483346"
+  },
+  {
+   "name": "0 dB foj_no_bc.precision",
+   "ok": true,
+   "detail": "reported 0.7269868806245257; recomputed 0.7269868806245257"
+  },
+  {
+   "name": "0 dB foj_no_bc.recall",
+   "ok": true,
+   "detail": "reported 0.6683285849952516; recomputed 0.6683285849952516"
+  },
+  {
+   "name": "0 dB foj_no_bc.per_image_f",
+   "ok": true,
+   "detail": "reported 40; recomputed 40"
+  },
+  {
+   "name": "0 dB foj_minus_gradient.n",
+   "ok": true,
+   "detail": "reported 40; recomputed 40"
+  },
+  {
+   "name": "0 dB foj_minus_gradient.mean",
+   "ok": true,
+   "detail": "reported 0.045128195940457846; recomputed 0.045128195940457846"
+  },
+  {
+   "name": "0 dB foj_minus_gradient.ci95",
+   "ok": true,
+   "detail": "reported 2; recomputed 2"
+  },
+  {
+   "name": "0 dB foj_minus_gradient.wins",
+   "ok": true,
+   "detail": "reported 27; recomputed 27"
+  },
+  {
+   "name": "0 dB foj_minus_gradient.losses",
+   "ok": true,
+   "detail": "reported 13; recomputed 13"
+  },
+  {
+   "name": "0 dB foj_minus_no_bc.n",
+   "ok": true,
+   "detail": "reported 40; recomputed 40"
+  },
+  {
+   "name": "0 dB foj_minus_no_bc.mean",
+   "ok": true,
+   "detail": "reported 0.07134830718278612; recomputed 0.07134830718278612"
+  },
+  {
+   "name": "0 dB foj_minus_no_bc.ci95",
+   "ok": true,
+   "detail": "reported 2; recomputed 2"
+  },
+  {
+   "name": "0 dB foj_minus_no_bc.wins",
+   "ok": true,
+   "detail": "reported 33; recomputed 33"
+  },
+  {
+   "name": "0 dB foj_minus_no_bc.losses",
+   "ok": true,
+   "detail": "reported 7; recomputed 7"
+  },
+  {
+   "name": "0 dB wins + losses <= n",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0 dB mean equals mean of per-image differences",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "8 dB gradient.dev_threshold",
+   "ok": true,
+   "detail": "reported 0.30000000000000004; recomputed 0.30000000000000004"
+  },
+  {
+   "name": "8 dB gradient.pooled_f",
+   "ok": true,
+   "detail": "reported 0.9650970457443122; recomputed 0.9650970457443122"
+  },
+  {
+   "name": "8 dB gradient.precision",
+   "ok": true,
+   "detail": "reported 0.9846599943878028; recomputed 0.9846599943878028"
+  },
+  {
+   "name": "8 dB gradient.recall",
+   "ok": true,
+   "detail": "reported 0.9462962962962963; recomputed 0.9462962962962963"
+  },
+  {
+   "name": "8 dB gradient.per_image_f",
+   "ok": true,
+   "detail": "reported 40; recomputed 40"
+  },
+  {
+   "name": "8 dB foj.dev_threshold",
+   "ok": true,
+   "detail": "reported 0.19999999999999998; recomputed 0.19999999999999998"
+  },
+  {
+   "name": "8 dB foj.pooled_f",
+   "ok": true,
+   "detail": "reported 0.9748737594047981; recomputed 0.9748737594047981"
+  },
+  {
+   "name": "8 dB foj.precision",
+   "ok": true,
+   "detail": "reported 0.9875323236054673; recomputed 0.9875323236054673"
+  },
+  {
+   "name": "8 dB foj.recall",
+   "ok": true,
+   "detail": "reported 0.9625356125356125; recomputed 0.9625356125356125"
+  },
+  {
+   "name": "8 dB foj.per_image_f",
+   "ok": true,
+   "detail": "reported 40; recomputed 40"
+  },
+  {
+   "name": "8 dB foj_minus_gradient.n",
+   "ok": true,
+   "detail": "reported 40; recomputed 40"
+  },
+  {
+   "name": "8 dB foj_minus_gradient.mean",
+   "ok": true,
+   "detail": "reported 0.02370190401802894; recomputed 0.02370190401802894"
+  },
+  {
+   "name": "8 dB foj_minus_gradient.ci95",
+   "ok": true,
+   "detail": "reported 2; recomputed 2"
+  },
+  {
+   "name": "8 dB foj_minus_gradient.wins",
+   "ok": true,
+   "detail": "reported 27; recomputed 27"
+  },
+  {
+   "name": "8 dB foj_minus_gradient.losses",
+   "ok": true,
+   "detail": "reported 13; recomputed 13"
+  },
+  {
+   "name": "8 dB wins + losses <= n",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "8 dB mean equals mean of per-image differences",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two per-image scores",
+   "rejected": true
+  },
+  {
+   "name": "change the primary mean by 0.001",
+   "rejected": true
+  },
+  {
+   "name": "replace an evaluation image with a development image",
+   "rejected": true
+  },
+  {
+   "name": "swap method labels foj and gradient",
+   "rejected": true
+  },
+  {
+   "name": "change the win count",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.045128195940457846,
+  "primary_ci95": [
+   0.021271229807224172,
+   0.06954556895691703
+  ],
+  "primary_wins_losses": [
+   27,
+   13
+  ],
+  "mechanism_mean": 0.07134830718278612,
+  "secondary_8db_mean": 0.02370190401802894
+ }
+}

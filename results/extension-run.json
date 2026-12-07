@@ -1,0 +1,17 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- bash -c \"cd . && environment/.venv/bin/python scripts/run_study.py\"",
+ "started": "2026-12-02T03:01:22+0530",
+ "finished": "2026-12-02T07:35:09+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/primary.json",
+  "results/runs/sealed-1/progress.jsonl",
+  "results/runs/sealed-1/receipts",
+  "results/runs/sealed-1/maps",
+  "results/runs/sealed-1.log",
+  "results/dev-baseline-check.json"
+ ],
+ "receipts": 150,
+ "post_run": "results/dev-baseline-check.json from scripts/dev_baseline_check.py (written after the run; reads the saved development maps, not sealed)"
+}

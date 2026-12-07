@@ -1,0 +1,14 @@
+# Claims
+
+Every sentence and number intended for the site or the email. Machine-readable copy: claims.json.
+
+- C1 (actual local execution): On 40 released synthetic images at 0 dB PSNR, the field of junctions beat a tuned Gaussian gradient by a mean of 0.045 per-image F (95% bootstrap interval 0.021 to 0.070). Evidence: results/primary.json#/by_psnr/0/foj_minus_gradient/mean, results/primary.json#/by_psnr/0/foj_minus_gradient/ci95, results/primary-validation.json.
+- C2 (actual local execution): The field of junctions won on 27 of 40 images and lost on 13. Evidence: results/primary.json#/by_psnr/0/foj_minus_gradient/wins, results/primary.json#/by_psnr/0/foj_minus_gradient/losses.
+- C3 (actual local execution): Pooled F at 0 dB: field of junctions 0.777, tuned gradient 0.726, field of junctions without boundary consistency 0.696. Evidence: results/primary.json#/by_psnr/0/foj/pooled_f, results/primary.json#/by_psnr/0/gradient/pooled_f, results/primary.json#/by_psnr/0/foj_no_bc/pooled_f.
+- C4 (actual local execution): Most of the gain is precision: 0.893 against 0.778, with recall 0.687 against 0.680. Evidence: results/primary.json#/by_psnr/0/foj/precision, results/primary.json#/by_psnr/0/gradient/precision, results/primary.json#/by_psnr/0/foj/recall, results/primary.json#/by_psnr/0/gradient/recall.
+- C5 (actual local execution): Setting the boundary consistency weight to 0 lowered per-image F by a mean of 0.071 (95% interval 0.048 to 0.094), with 33 wins and 7 losses of 40. Evidence: results/primary.json#/by_psnr/0/foj_minus_no_bc/mean, results/primary.json#/by_psnr/0/foj_minus_no_bc/ci95, results/primary.json#/by_psnr/0/foj_minus_no_bc/wins.
+- C6 (actual local execution): At 8 dB the gap is 0.024 (95% interval 0.008 to 0.040). Evidence: results/primary.json#/by_psnr/8/foj_minus_gradient/mean, results/primary.json#/by_psnr/8/foj_minus_gradient/ci95.
+- C7 (actual local execution): On a 10-image development slice, field of junctions pooled F is 0.784 at 0 dB and 0.981 at 8 dB, in line with the paper's Figure 7 value of about 0.75 at 0 dB. Evidence: results/dev-baseline-check.json#/by_psnr/0/foj/pooled_f, results/dev-baseline-check.json#/by_psnr/8/foj/pooled_f, BASELINE_FIDELITY.md.
+- C8 (separately implemented local validation): An independent validator recomputed every primary value to within 1e-9 and rejected 5 of 5 planted corruptions. Evidence: results/primary-validation.json.
+- C9 (clean rerun): The gradient control reran exactly (100 of 100 image scores); 4 of 150 field-of-junctions maps reran bit for bit and the other 146 were not rerun. Evidence: results/rerun.json.
+- C10 (locally frozen): Settings were reduced from the paper: stride 3 and 100 refinement iterations instead of stride 1 and 1000, scored on pixel edge maps with a 2-pixel tolerance. Evidence: PROTOCOL.md, results/primary.json#/settings.

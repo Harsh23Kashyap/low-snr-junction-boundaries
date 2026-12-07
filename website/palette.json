@@ -1,0 +1,106 @@
+{
+ "pairs": [
+  {
+   "name": "light text on page",
+   "fg": "#2a2926",
+   "bg": "#f4f2ee",
+   "kind": "text"
+  },
+  {
+   "name": "light secondary text on page",
+   "fg": "#5d5a54",
+   "bg": "#f4f2ee",
+   "kind": "text"
+  },
+  {
+   "name": "light ink links and focus on page",
+   "fg": "#1d1957",
+   "bg": "#f4f2ee",
+   "kind": "text"
+  },
+  {
+   "name": "light chart points on page",
+   "fg": "#77736b",
+   "bg": "#f4f2ee",
+   "kind": "ui"
+  },
+  {
+   "name": "light text on sheet",
+   "fg": "#2a2926",
+   "bg": "#fbfaf7",
+   "kind": "text"
+  },
+  {
+   "name": "light secondary text on sheet",
+   "fg": "#5d5a54",
+   "bg": "#fbfaf7",
+   "kind": "text"
+  },
+  {
+   "name": "light ink links and focus on sheet",
+   "fg": "#1d1957",
+   "bg": "#fbfaf7",
+   "kind": "text"
+  },
+  {
+   "name": "light chart points on sheet",
+   "fg": "#77736b",
+   "bg": "#fbfaf7",
+   "kind": "ui"
+  },
+  {
+   "name": "dark text on page",
+   "fg": "#e8e6e1",
+   "bg": "#1b1c20",
+   "kind": "text"
+  },
+  {
+   "name": "dark secondary text on page",
+   "fg": "#a9a59c",
+   "bg": "#1b1c20",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink links and focus on page",
+   "fg": "#b9b6f0",
+   "bg": "#1b1c20",
+   "kind": "text"
+  },
+  {
+   "name": "dark chart points on page",
+   "fg": "#8d897f",
+   "bg": "#1b1c20",
+   "kind": "ui"
+  },
+  {
+   "name": "dark text on sheet",
+   "fg": "#e8e6e1",
+   "bg": "#24252a",
+   "kind": "text"
+  },
+  {
+   "name": "dark secondary text on sheet",
+   "fg": "#a9a59c",
+   "bg": "#24252a",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink links and focus on sheet",
+   "fg": "#b9b6f0",
+   "bg": "#24252a",
+   "kind": "text"
+  },
+  {
+   "name": "dark chart points on sheet",
+   "fg": "#8d897f",
+   "bg": "#24252a",
+   "kind": "ui"
+  },
+  {
+   "name": "map ink on vellum (both schemes)",
+   "fg": "#1d1957",
+   "bg": "#f4f2ee",
+   "kind": "ui"
+  }
+ ]
+}

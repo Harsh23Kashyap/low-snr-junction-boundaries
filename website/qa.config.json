@@ -1,0 +1,96 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": [
+  "foj-bench-prefs"
+ ],
+ "colorSchemes": [
+  "dark"
+ ],
+ "steps": [
+  {
+   "name": "select voronoi 055 from the strip",
+   "actions": [
+    {
+     "click": "[data-case=voronoi_055]"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#evidence h3",
+      "voronoi 055"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "compare with blobs 060",
+   "actions": [
+    {
+     "select": [
+      "#compare-pick",
+      "blobs_060"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#compare-cap",
+      "against blobs 060"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "filter to blobs",
+   "actions": [
+    {
+     "click": "[data-filter=blobs]"
+    }
+   ],
+   "expect": [
+    {
+     "hidden": "[data-case=voronoi_050]"
+    }
+   ]
+  },
+  {
+   "name": "open methods and limits",
+   "actions": [
+    {
+     "click": "details summary"
+    }
+   ],
+   "expect": [
+    {
+     "visible": "details[open] li"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "reducedExpect": [
+   {
+    "hidden": "#play"
+   }
+  ],
+  "play": "#play",
+  "pausedExpect": [
+   {
+    "text": [
+     "#playstate",
+     "paused"
+    ]
+   }
+  ]
+ },
+ "export": {
+  "trigger": "#export",
+  "checker": "python3 website/tools/check_export.py {file} website/dist/data.json"
+ },
+ "minTabStops": 8
+}
